@@ -1,0 +1,9 @@
+[
+  {
+    "op": "add",
+    "path": "/attributes/mealVarietyCode",
+    "value": "grain-{type}",
+    "file": "game:itemtypes/food/flour.json",
+    "side": "Server"
+  }
+]

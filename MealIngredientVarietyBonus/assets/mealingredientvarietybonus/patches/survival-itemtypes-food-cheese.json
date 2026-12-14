@@ -1,0 +1,9 @@
+[
+  {
+    "op": "add",
+    "path": "/attributes/mealVarietyCode",
+    "value": "cheese-{type}",
+    "file": "game:itemtypes/food/cheese.json",
+    "side": "Server"
+  }
+]

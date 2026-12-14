@@ -1,0 +1,8 @@
+{
+  "mealClasses": [
+    "BlockMeal",
+    "BlockPie",
+    "BlockCookedContainer",
+    "BlockCrock"
+  ]
+}

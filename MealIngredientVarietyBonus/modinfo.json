@@ -1,0 +1,15 @@
+{
+    "$schema": "https://moddbcdn.vintagestory.at/schema/modinfo.latest.json",
+    "type": "Code",
+    "modid": "mealingredientvarietybonus",
+    "name": "MealIngredientVarietyBonus",
+    "authors": [
+        "Wondiws98"
+    ],
+    "description": "Ingredient variety results in better meals.",
+    "version": "1.0.0",
+    "dependencies": {
+      "game": ""
+    },
+  "side": "Universal"
+}

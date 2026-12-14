@@ -1,0 +1,9 @@
+[
+  {
+    "op": "add",
+    "path": "/attributes/mealVarietyCode",
+    "value": "bushmeat",
+    "file": "game:itemtypes/food/bushmeat.json",
+    "side": "Server"
+  }
+]

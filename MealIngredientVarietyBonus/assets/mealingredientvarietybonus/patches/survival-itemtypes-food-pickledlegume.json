@@ -1,0 +1,9 @@
+[
+  {
+    "op": "add",
+    "path": "/attributes/mealVarietyCode",
+    "value": "legume-{type}",
+    "file": "game:itemtypes/food/pickledlegume.json",
+    "side": "Server"
+  }
+]
